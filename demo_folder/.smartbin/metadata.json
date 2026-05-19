@@ -1,0 +1,71 @@
+{
+  "config": {
+    "target_folder": "d:\\Dev\\KFAU-Operating-Systems\\demo_folder",
+    "baseline_interval": 5,
+    "created_at": "2026-05-19T16:09:56.181127+00:00"
+  },
+  "files": {
+    "config.txt": {
+      "versions": [
+        {
+          "version": 1,
+          "timestamp": "2026-05-19T16:09:56.183086+00:00",
+          "event": "created",
+          "type": "baseline",
+          "storage": "baselines/config.txt/v1_20260519T160956.gz",
+          "hash_before": null,
+          "hash_after": "e623313aebe3ab90dde8d93ae4676abff382e9425f1e661346913e901e18b94c"
+        },
+        {
+          "version": 2,
+          "timestamp": "2026-05-19T16:09:56.233034+00:00",
+          "event": "modified",
+          "type": "delta",
+          "storage": "deltas/config.txt/v2_20260519T160956.patch",
+          "hash_before": "e623313aebe3ab90dde8d93ae4676abff382e9425f1e661346913e901e18b94c",
+          "hash_after": "5dfcdf8db3adc1c0dcdf2d34bf37b95faf727ede31976825bdf45cd8f6cf4887"
+        }
+      ]
+    },
+    "readme.txt": {
+      "versions": [
+        {
+          "version": 1,
+          "timestamp": "2026-05-19T16:09:56.184673+00:00",
+          "event": "created",
+          "type": "baseline",
+          "storage": "baselines/readme.txt/v1_20260519T160956.gz",
+          "hash_before": null,
+          "hash_after": "53129fca2cd0d4f4d5992094163d2d4eadfd1304dd69e1963e45625760a9a00c"
+        },
+        {
+          "version": 2,
+          "timestamp": "2026-05-19T16:09:56.202511+00:00",
+          "event": "modified",
+          "type": "delta",
+          "storage": "deltas/readme.txt/v2_20260519T160956.patch",
+          "hash_before": "53129fca2cd0d4f4d5992094163d2d4eadfd1304dd69e1963e45625760a9a00c",
+          "hash_after": "24ccdc6a506a058be596483791f878e654a4daeff1ced128bf1ced3e5b0a8526"
+        },
+        {
+          "version": 3,
+          "timestamp": "2026-05-19T16:09:56.217755+00:00",
+          "event": "modified",
+          "type": "delta",
+          "storage": "deltas/readme.txt/v3_20260519T160956.patch",
+          "hash_before": "24ccdc6a506a058be596483791f878e654a4daeff1ced128bf1ced3e5b0a8526",
+          "hash_after": "2e28f4d7c3df4099be02e1c31effa14cc8089f8d7dc02f568218daab5ae9edb0"
+        },
+        {
+          "version": 4,
+          "timestamp": "2026-05-19T16:09:56.236372+00:00",
+          "event": "rollback",
+          "type": "baseline",
+          "storage": "(rollback to v1)",
+          "hash_before": null,
+          "hash_after": "53129fca2cd0d4f4d5992094163d2d4eadfd1304dd69e1963e45625760a9a00c"
+        }
+      ]
+    }
+  }
+}

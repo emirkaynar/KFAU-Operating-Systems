@@ -1,0 +1,4 @@
+setting1=false
+setting2=200
+setting3=world
+setting4=new_value
